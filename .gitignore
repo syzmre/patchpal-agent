@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.so
+.env
+.venv/
+.gradio/
+.vscode/
+.idea/
+*.db
+chromadb/
+venv/
+repo
+

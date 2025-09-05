@@ -1,0 +1,14 @@
+chromadb
+tree-sitter
+gitpython
+python-dotenv
+autogen-agentchat
+autogen-ext[openai]
+autogen-ext[ollama]
+gradio
+asyncio
+load_dotenv
+PyGithub
+tree_sitter_python
+openai
+
